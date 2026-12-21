@@ -690,7 +690,9 @@ footer { background:var(--qi-forest); }
                 <div class="cita-campo"><label for="terapia">Terapia</label>
                     <select id="terapia" required>
                         <option value="">Selecciona una terapia</option>
-                        <option>Medicina china</option><option>Acupuntura</option><option>Reiki</option>
+                       
+<option>Método Qi</option><option>Medicina china</option><option>Acupuntura</option>
+
                         <option>Terapia energética</option><option>Masaje</option><option>Tarot</option>
                     </select>
                 </div>
@@ -715,7 +717,7 @@ footer { background:var(--qi-forest); }
                 <div class="cita-campo full"><label for="nameEn">Full name</label><input id="nameEn" required autocomplete="name"></div>
                 <div class="cita-campo"><label for="phoneEn">Phone / WhatsApp</label><input id="phoneEn" type="tel" required autocomplete="tel"></div>
                 <div class="cita-campo"><label for="therapyEn">Therapy</label>
-                    <select id="therapyEn" required><option value="">Choose a therapy</option><option>Chinese medicine</option><option>Acupuncture</option><option>Reiki</option><option>Energy therapy</option><option>Massage</option><option>Tarot</option></select>
+                    <select id="therapyEn" required><option value="">Choose a therapy</option><option>Chinese medicine</option><option>Acupuncture</option><option>Qi Method</option><option>Energy therapy</option><option>Massage</option><option>Tarot</option></select>
                 </div>
                 <div class="cita-campo"><label for="durationEn">Duration</label><select id="durationEn" required disabled><option value="">Choose therapy first</option></select></div>
                 <div class="cita-campo"><label for="modeEn">Session type</label><select id="modeEn" required disabled><option value="">Choose therapy first</option></select></div>
@@ -733,9 +735,9 @@ footer { background:var(--qi-forest); }
             <img id="fotoConsulta" src="consulta-el-templo-alta-calidad.jpg%20nitida.jpg?v=2" alt="Espacio de El Templo del Qi en Santanyí" loading="lazy">
             <div>
                 <div data-lang="es"><h2>Sobre El Templo del Qi</h2>
-                <p>El Templo del Qi es un espacio de bienestar en Santanyí creado para ofrecer un ambiente tranquilo, acogedor y cercano. Aquí encontrarás Medicina Tradicional China, acupuntura, Reiki, terapia energética, masajes y Tarot, con sesiones adaptadas a cada persona.</p>
+                <p>El Templo del Qi es un espacio de bienestar en Santanyí creado para ofrecer un ambiente tranquilo, acogedor y cercano. Aquí encontrarás Medicina Tradicional China, acupuntura, Método Qi, terapia energética masajes y Tarot, con sesiones adaptadas a cada persona.</p>
                 <p>📍 Carrer de Felanitx, 32 · Santanyí, Mallorca<br>🌿 Presencial y online según la terapia.</p>
-                </div><div class="en" data-lang="en"><h2>About El Templo del Qi</h2><p>El Templo del Qi is a wellness space in Santanyí designed to offer a calm, welcoming and personal environment. We offer Chinese Medicine, acupuncture, Reiki, energy therapy, massage and Tarot, with sessions tailored to each person.</p><p>📍 Carrer de Felanitx, 32 · Santanyí, Mallorca<br>🌿 In-person and online sessions depending on the therapy.</p></div>
+                </div><div class="en" data-lang="en"><h2>About El Templo del Qi</h2><p>El Templo del Qi is a wellness space in Santanyí designed to offer a calm, welcoming and personal environment. We offer Chinese Medicine, acupuncture, Qi Method , energy therapy, massage and Tarot, with sessions tailored to each person.</p><p>📍 Carrer de Felanitx, 32 · Santanyí, Mallorca<br>🌿 In-person and online sessions depending on the therapy.</p></div>
                 <a data-lang="es" href="#citas" class="contacto-btn">Reservar cita</a><a data-lang="en" href="#appointments" class="contacto-btn">Book an appointment</a>
             </div>
         </div>
@@ -790,7 +792,7 @@ if(localStorage.getItem("qi-lang")==="en")document.body.classList.add("lang-en")
     const opciones = {
         "Medicina china": { duraciones:["60 min"], modalidades:["Presencial","Online"] },
         "Acupuntura": { duraciones:["40 min"], modalidades:["Presencial"] },
-        "Reiki": { duraciones:["60 min"], modalidades:["Presencial","Online"] },
+        "Método Qi": { duraciones:["60 min"], modalidades:["Presencial","Online"] },
         "Terapia energética": { duraciones:["60 min"], modalidades:["Presencial","Online"] },
         "Masaje": { duraciones:["30 min","60 min"], modalidades:["Presencial"] },
         "Tarot": { duraciones:["30 min","60 min","90 min"], modalidades:["Presencial","Online"] }
@@ -827,7 +829,7 @@ if(localStorage.getItem("qi-lang")==="en")document.body.classList.add("lang-en")
     const options = {
         "Chinese medicine": { durations:["60 min"], modes:["In person","Online"] },
         "Acupuncture": { durations:["40 min"], modes:["In person"] },
-        "Reiki": { durations:["60 min"], modes:["In person","Online"] },
+       "Qi Method": { durations:["60 min"], modes:["In person","Online"] },
         "Energy therapy": { durations:["60 min"], modes:["In person","Online"] },
         "Massage": { durations:["30 min","60 min"], modes:["In person"] },
         "Tarot": { durations:["30 min","60 min","90 min"], modes:["In person","Online"] }
